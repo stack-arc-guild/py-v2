@@ -1,0 +1,6 @@
+# py-v2 (stack-arc-guild) local ignores
+.vscode/
+.cache/
+.pytest_cache/
+bin/
+*.test
